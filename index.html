@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TrustMark - AI Content Detection</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <div class="logo-box">T</div>
+                <h1 class="logo-title">TrustMark</h1>
+                <span class="logo-subtitle">Content Detection System</span>
+            </div>
+            <nav class="nav">
+                <button class="btn-primary">Detection</button>
+                <button class="btn-link">Dashboard</button>
+            </nav>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Detect AI Generated Content <br><span>with Confidence</span></h2>
+                <p>Ensure academic integrity and content authenticity with TrustMark's advanced detection system.</p>
+                <a href="#" class="btn-cta">⚡ Start Analysis</a>
+            </div>
+            <div class="hero-img">
+                <img src="content.png" alt="AI Detection Illustration" />
+            </div>
+        </section>
+        </section>
+
+        <!-- Main Content -->
+        <section class="grid">
+            <!-- Text Analysis -->
+            <div class="card">
+                <h3 class="card-title">Text Analysis</h3>
+                <p class="card-desc">
+                    Paste or type the content you want to analyze for AI generation detection.
+                </p>
+                <textarea id="inputText" class="textarea" placeholder="Paste your text here for analysis..."></textarea>
+                <div class="info-line">
+                    <span id="charCount">0 characters</span>
+                    <span>Minimum 50 characters recommended</span>
+                </div>
+                <button id="analyzeBtn" class="btn-analyze">⚡ Analyze Content</button>
+            </div>
+
+            <!-- Detection Results -->
+            <div class="card center">
+                <h3 class="card-title">Detection Results</h3>
+                <p class="card-desc">
+                    Statistical analysis with confidence intervals and guarantees.
+                </p>
+                <div id="results" class="placeholder">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor" stroke-width="1.5">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                    </svg>
+                    <p>Enter text and click "Analyze Content" to begin detection.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2025 TrustMark. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
